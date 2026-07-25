@@ -1,0 +1,29 @@
+{
+  "assertion_id": "synthea_not_271737000_ab07c6",
+  "program": "radv",
+  "claim": "Submitted for risk adjustment from this encounter: Anemia",
+  "verdict": "insufficient",
+  "model_verdict": "insufficient",
+  "rationale": "The record only lists a general examination visit type and medications ordered (Clopidogrel, Simvastatin, metoprolol succinate, Nitroglycerin), none of which are indicated for or associated with treatment of anemia. There is no mention of anemia being diagnosed, evaluated, monitored, or treated at this encounter.",
+  "evidence": [
+    {
+      "quote": "Visit type: General examination of patient",
+      "why": "Shows the encounter type but does not document any assessment or evaluation of anemia.",
+      "verified": true
+    },
+    {
+      "quote": "Clopidogrel 75 MG Oral Tablet\n  - Simvastatin 20 MG Oral Tablet\n  - 24 HR metoprolol succinate 100 MG Extended Release Oral Tablet\n  - Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray",
+      "why": "These are cardiovascular medications with no connection to anemia treatment, and the record contains no other clinical documentation.",
+      "verified": true
+    }
+  ],
+  "needs_human": true,
+  "human_reason": "The record does not settle this. A human reviews the full chart before anything is changed.",
+  "policy_notes": [],
+  "model": "claude-sonnet-5",
+  "mode": "live",
+  "usage": {
+    "input_tokens": 913,
+    "output_tokens": 342
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "assertion_id": "synthea_not_84757009_5a1b24",
+  "program": "radv",
+  "claim": "Submitted for risk adjustment from this encounter: Epilepsy",
+  "verdict": "not_supported",
+  "model_verdict": "not_supported",
+  "rationale": "The encounter is a well child visit with only vital signs and screening measurements recorded. There is no mention of epilepsy, seizures, or any related evaluation, monitoring, or treatment at this encounter.",
+  "evidence": [
+    {
+      "quote": "Visit type: Well child visit",
+      "why": "Shows the encounter type had no documented focus on epilepsy or neurological condition",
+      "verified": true
+    },
+    {
+      "quote": "Tobacco smoking status: Never smoked tobacco (finding)",
+      "why": "Represents the last recorded item at this encounter, confirming no diagnosis of epilepsy was noted or addressed",
+      "verified": true
+    }
+  ],
+  "needs_human": true,
+  "human_reason": "The record does not support the submitted data. A human decides what happens next \u2014 correcting or deleting the submission, not the record.",
+  "policy_notes": [],
+  "model": "claude-sonnet-5",
+  "mode": "live",
+  "usage": {
+    "input_tokens": 1069,
+    "output_tokens": 217
+  }
+}

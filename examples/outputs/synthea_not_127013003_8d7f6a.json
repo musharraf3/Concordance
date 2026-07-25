@@ -1,0 +1,29 @@
+{
+  "assertion_id": "synthea_not_127013003_8d7f6a",
+  "program": "radv",
+  "claim": "Submitted for risk adjustment from this encounter: Disorder of kidney due to diabetes mellitus",
+  "verdict": "not_supported",
+  "model_verdict": "not_supported",
+  "rationale": "The encounter record is a dental visit for gingivitis and tooth infection; there is no mention of kidney disease, diabetes, or any renal assessment or treatment at this encounter.",
+  "evidence": [
+    {
+      "quote": "Reason for visit: Gingivitis",
+      "why": "Shows the encounter's actual focus, unrelated to diabetic kidney disease",
+      "verified": true
+    },
+    {
+      "quote": "Simple extraction of tooth (reason: Infection of tooth)",
+      "why": "Confirms all documented procedures are dental, with no reference to kidney or diabetes management",
+      "verified": true
+    }
+  ],
+  "needs_human": true,
+  "human_reason": "The record does not support the submitted data. A human decides what happens next \u2014 correcting or deleting the submission, not the record.",
+  "policy_notes": [],
+  "model": "claude-sonnet-5",
+  "mode": "live",
+  "usage": {
+    "input_tokens": 1100,
+    "output_tokens": 204
+  }
+}

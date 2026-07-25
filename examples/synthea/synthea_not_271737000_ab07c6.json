@@ -1,0 +1,14 @@
+{
+  "assertion_id": "synthea_not_271737000_ab07c6",
+  "program": "radv",
+  "note": "Synthea public record \u00b7 Anemia \u00b7 a later encounter whose record never mentions it",
+  "claim": "Submitted for risk adjustment from this encounter: Anemia",
+  "detail": {
+    "condition": "Anemia",
+    "snomed_code": "271737000",
+    "date_of_service": "2004-03-05",
+    "source": "Synthea synthetic patient record"
+  },
+  "source_record": "SYNTHEA SYNTHETIC RECORD \u2014 encounter 2004-03-05\nVisit type: General examination of patient\n\nMedications ordered:\n  - Clopidogrel 75 MG Oral Tablet\n  - Simvastatin 20 MG Oral Tablet\n  - 24 HR metoprolol succinate 100 MG Extended Release Oral Tablet\n  - Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray",
+  "ground_truth": "not_supported"
+}

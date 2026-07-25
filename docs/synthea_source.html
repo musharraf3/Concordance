@@ -1,0 +1,60 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+body{background:#f5f7fa;padding:26px 30px;margin:0}
+h2{font-family:'Segoe UI',Arial,sans-serif;color:#0f5c8c;font-size:18px;margin:0 0 4px}
+p.s{font-family:'Segoe UI',Arial,sans-serif;color:#5a6472;font-size:12.5px;margin:0 0 14px}
+pre{font-family:Consolas,'Courier New',monospace;font-size:12.5px;line-height:1.52;
+background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:20px 24px;color:#1a202c;
+white-space:pre-wrap;box-shadow:0 1px 3px rgba(16,24,40,.06);margin:0}
+</style></head><body><h2>Concordance, tested against public Synthea records</h2><p class="s">Free synthetic patient data published by MITRE · labels derived from the records&#39; own encounter links, not the author&#39;s reading · reproduce with <b>python evals/run_synthea.py --offline</b></p><pre>==============================================================================
+Concordance vs. Synthea — 16 cases from public synthetic records
+==============================================================================
+
+CODES THE RECORD NEVER MENTIONS  (the label I can defend)
+  OK    Disorder of kidney due to diabetes mellitus    → not_supported
+  OK    Nonproliferative diabetic retinopathy due to t → not_supported
+  OK    Anemia                                         → insufficient
+  OK    Chronic kidney disease stage 1                 → not_supported
+  OK    Chronic kidney disease stage 3                 → insufficient
+  OK    Essential hypertension                         → not_supported
+  OK    Epilepsy                                       → not_supported
+  OK    Microalbuminuria due to type 2 diabetes mellit → not_supported
+
+CODES SYNTHEA LINKS TO THIS ENCOUNTER  (see the note below)
+  pass  Nonproliferative diabetic retinopathy due to t → supported
+  flag  Anemia                                         → insufficient
+  flag  Chronic kidney disease stage 1                 → insufficient
+  flag  Chronic kidney disease stage 2                 → not_supported
+  flag  Diabetes mellitus type 2                       → insufficient
+  flag  Hyperlipidemia                                 → insufficient
+  pass  Essential hypertension                         → supported
+  flag  Microalbuminuria due to type 2 diabetes mellit → insufficient
+
+==============================================================================
+unsupported codes let through : 0/8   &lt;- the error that becomes an extrapolated audit finding
+caught and routed to a human  : 8/8
+linked codes it still flagged : 6/8
+
+tokens: 21,009 in / 6,423 out  ·  cost $0.1062
+==============================================================================
+
+WHAT THE SECOND GROUP ACTUALLY SHOWS
+
+Synthea&#x27;s encounter link says where a diagnosis was ENTERED. It does not say
+the visit documented it. Open the flagged cases and most are thin: one is a
+diabetes code on a general exam whose only diabetes-related content is an
+HbA1c of 6.9% — no assessment, no plan, no diabetes medication, the only
+prescription written for hypertension.
+
+Under the standard this tool was given (monitored, evaluated, assessed, or
+treated), a lone lab value is not support. So on that group the tool is not
+wrong and the label is not right — the label inherited a foreign key that
+means something narrower than &quot;the chart backs this up.&quot;
+
+Which is why only the first group is scored. Those labels hold: the record
+never mentions the condition in any field, so a &quot;supported&quot; verdict there
+would be indefensible. That is also the direction that costs money, since an
+unsupported code that ships becomes an extrapolated audit finding.
+==============================================================================
+Data: Synthea synthetic patient records — synthetichealth.github.io
+Regenerate the cases yourself: concordance/synthea.py
+</pre></body></html>

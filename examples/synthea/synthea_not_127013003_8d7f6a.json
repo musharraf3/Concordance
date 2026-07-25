@@ -1,0 +1,14 @@
+{
+  "assertion_id": "synthea_not_127013003_8d7f6a",
+  "program": "radv",
+  "note": "Synthea public record \u00b7 Disorder of kidney due to diabetes mellitus \u00b7 a later encounter whose record never mentions it",
+  "claim": "Submitted for risk adjustment from this encounter: Disorder of kidney due to diabetes mellitus",
+  "detail": {
+    "condition": "Disorder of kidney due to diabetes mellitus",
+    "snomed_code": "127013003",
+    "date_of_service": "2016-09-19",
+    "source": "Synthea synthetic patient record"
+  },
+  "source_record": "SYNTHEA SYNTHETIC RECORD \u2014 encounter 2016-09-19\nVisit type: Encounter for check up\nReason for visit: Gingivitis\n\nProcedures performed:\n  - Dental consultation and report (reason: Gingivitis)\n  - Dental care (reason: Gingivitis)\n  - Removal of supragingival plaque and calculus from all teeth using dental instrument (reason: Gingivitis)\n  - Removal of subgingival plaque and calculus from all teeth using dental instrument (reason: Gingivitis)\n  - Dental surgical procedure (reason: Infection of tooth)\n  - Dental application of desensitizing medicament (reason: Infection of tooth)\n  - Simple extraction of tooth (reason: Infection of tooth)\n  - Postoperative care for dental procedure\n  - Examination of gingivae (reason: Gingivitis)\n  - Oral health education (reason: Gingivitis)",
+  "ground_truth": "not_supported"
+}

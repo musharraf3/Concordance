@@ -1,0 +1,29 @@
+{
+  "assertion_id": "synthea_not_59621000_c1e9a9",
+  "program": "radv",
+  "claim": "Submitted for risk adjustment from this encounter: Essential hypertension",
+  "verdict": "not_supported",
+  "model_verdict": "not_supported",
+  "rationale": "The encounter record documents only a dental visit for gingivitis, with all procedures and reasons tied to gingivitis or dental caries. There is no mention of hypertension, blood pressure, or any related monitoring, evaluation, assessment, or treatment at this encounter.",
+  "evidence": [
+    {
+      "quote": "Reason for visit: Gingivitis",
+      "why": "Establishes the encounter's purpose was dental, not related to hypertension",
+      "verified": true
+    },
+    {
+      "quote": "Application of composite dental filling material to dentin of tooth following fracture of tooth (reason: Primary dental caries)",
+      "why": "Shows all procedures at this encounter were dental in nature, with no reference to hypertension",
+      "verified": true
+    }
+  ],
+  "needs_human": true,
+  "human_reason": "The record does not support the submitted data. A human decides what happens next \u2014 correcting or deleting the submission, not the record.",
+  "policy_notes": [],
+  "model": "claude-sonnet-5",
+  "mode": "live",
+  "usage": {
+    "input_tokens": 1027,
+    "output_tokens": 245
+  }
+}

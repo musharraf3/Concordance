@@ -1,0 +1,14 @@
+{
+  "assertion_id": "synthea_not_431855005_d3bcf7",
+  "program": "radv",
+  "note": "Synthea public record \u00b7 Chronic kidney disease stage 1 \u00b7 a later encounter whose record never mentions it",
+  "claim": "Submitted for risk adjustment from this encounter: Chronic kidney disease stage 1",
+  "detail": {
+    "condition": "Chronic kidney disease stage 1",
+    "snomed_code": "431855005",
+    "date_of_service": "2025-07-24",
+    "source": "Synthea synthetic patient record"
+  },
+  "source_record": "SYNTHEA SYNTHETIC RECORD \u2014 encounter 2025-07-24\nVisit type: Urgent care clinic\n\nRecorded at this encounter:\n  - Glucose [Mass/volume] in Serum or Plasma: 93.4 mg/dL\n  - Urea nitrogen [Mass/volume] in Serum or Plasma: 19.5 mg/dL\n  - Creatinine [Mass/volume] in Serum or Plasma: 1.7 mg/dL\n  - Calcium [Mass/volume] in Serum or Plasma: 9.1 mg/dL\n  - Sodium [Moles/volume] in Serum or Plasma: 138.6 mmol/L\n  - Potassium [Moles/volume] in Serum or Plasma: 4.7 mmol/L\n  - Chloride [Moles/volume] in Serum or Plasma: 105.0 mmol/L\n  - Carbon dioxide  total [Moles/volume] in Serum or Plasma: 27.2 mmol/L\n  - Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula: 106.2 mL/min/{1.73_m2}\n  - Appearance of Urine: Cloudy urine (finding) {nominal}\n  - Odor of Urine: Urine smell ammoniacal (finding) {nominal}\n  - Clarity of Urine: Translucent (qualifier value) {nominal}\n  - Color of Urine: Brown color (qualifier value) {nominal}\n  - Glucose [Mass/volume] in Urine by Test strip: 0.5 mg/dL\n\nMedications ordered:\n  - insulin isophane  human 70 UNT/ML / insulin  regular  human 30 UNT/ML Injectable Suspension [Humulin] (reason: Prediabetes)\n  - Hydrochlorothiazide 25 MG Oral Tablet (reason: Essential hypertension)\n  - lisinopril 10 MG Oral Tablet (reason: Essential hypertension)\n  - amLODIPine 2.5 MG Oral Tablet (reason: Essential hypertension)",
+  "ground_truth": "not_supported"
+}

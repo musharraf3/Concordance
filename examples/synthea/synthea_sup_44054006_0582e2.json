@@ -1,0 +1,14 @@
+{
+  "assertion_id": "synthea_sup_44054006_0582e2",
+  "program": "radv",
+  "note": "Synthea public record \u00b7 Diabetes mellitus type 2 \u00b7 the encounter where this diagnosis was recorded",
+  "claim": "Submitted for risk adjustment from this encounter: Diabetes mellitus type 2",
+  "detail": {
+    "condition": "Diabetes mellitus type 2",
+    "snomed_code": "44054006",
+    "date_of_service": "2025-12-08",
+    "source": "Synthea synthetic patient record"
+  },
+  "source_record": "SYNTHEA SYNTHETIC RECORD \u2014 encounter 2025-12-08\nVisit type: General examination of patient\n\nRecorded at this encounter:\n  - Hemoglobin A1c/Hemoglobin.total in Blood: 6.9 %\n  - Body Height: 173.4 cm\n  - Pain severity - 0-10 verbal numeric rating [Score] - Reported: 1.0 {score}\n  - Body Weight: 82.6 kg\n  - Body mass index: 27.5 kg/m2\n  - Diastolic Blood Pressure: 117.0 mm[Hg]\n  - Systolic Blood Pressure: 158.0 mm[Hg]\n  - Heart rate: 62.0 /min\n  - Respiratory rate: 13.0 /min\n  - Glucose [Mass/volume] in Blood: 83.6 mg/dL\n  - Urea nitrogen [Mass/volume] in Blood: 7.1 mg/dL\n  - Creatinine [Mass/volume] in Blood: 1.4 mg/dL\n  - Calcium [Mass/volume] in Blood: 9.7 mg/dL\n  - Sodium [Moles/volume] in Blood: 140.2 mmol/L\n\nProcedures performed:\n  - Assessment of health and social care needs\n  - Assessment of anxiety\n  - Depression screening\n  - Depression screening\n\nMedications ordered:\n  - amLODIPine 2.5 MG Oral Tablet (reason: Essential hypertension)\n  - amLODIPine 2.5 MG Oral Tablet (reason: Essential hypertension)",
+  "ground_truth": "supported"
+}

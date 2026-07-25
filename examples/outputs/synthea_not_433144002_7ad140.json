@@ -1,0 +1,18 @@
+{
+  "assertion_id": "synthea_not_433144002_7ad140",
+  "program": "radv",
+  "claim": "Submitted for risk adjustment from this encounter: Chronic kidney disease stage 3",
+  "verdict": "insufficient",
+  "model_verdict": "insufficient",
+  "rationale": "The encounter record only lists medications ordered for diabetes mellitus type 2 and essential hypertension. There is no mention of chronic kidney disease stage 3 anywhere in the record, nor any evidence it was monitored, evaluated, assessed, or treated at this encounter.",
+  "evidence": [],
+  "needs_human": true,
+  "human_reason": "The record does not settle this. A human reviews the full chart before anything is changed.",
+  "policy_notes": [],
+  "model": "claude-sonnet-5",
+  "mode": "live",
+  "usage": {
+    "input_tokens": 1017,
+    "output_tokens": 119
+  }
+}

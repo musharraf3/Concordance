@@ -1,0 +1,14 @@
+{
+  "assertion_id": "synthea_not_84757009_5a1b24",
+  "program": "radv",
+  "note": "Synthea public record \u00b7 Epilepsy \u00b7 a later encounter whose record never mentions it",
+  "claim": "Submitted for risk adjustment from this encounter: Epilepsy",
+  "detail": {
+    "condition": "Epilepsy",
+    "snomed_code": "84757009",
+    "date_of_service": "2006-07-09",
+    "source": "Synthea synthetic patient record"
+  },
+  "source_record": "SYNTHEA SYNTHETIC RECORD \u2014 encounter 2006-07-09\nVisit type: Well child visit\n\nRecorded at this encounter:\n  - Body Height: 68.6 cm\n  - Pain severity - 0-10 verbal numeric rating [Score] - Reported: 4.0 {score}\n  - Body Weight: 9.2 kg\n  - Weight-for-length Per age and sex: 89.6 %\n  - Head Occipital-frontal circumference Percentile: 44.5 %\n  - Head Occipital-frontal circumference: 43.6 cm\n  - Diastolic Blood Pressure: 85.0 mm[Hg]\n  - Systolic Blood Pressure: 123.0 mm[Hg]\n  - Heart rate: 91.0 /min\n  - Respiratory rate: 16.0 /min\n  - Tobacco smoking status: Never smoked tobacco (finding)",
+  "ground_truth": "not_supported"
+}

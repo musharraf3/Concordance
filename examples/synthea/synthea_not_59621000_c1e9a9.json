@@ -1,0 +1,14 @@
+{
+  "assertion_id": "synthea_not_59621000_c1e9a9",
+  "program": "radv",
+  "note": "Synthea public record \u00b7 Essential hypertension \u00b7 a later encounter whose record never mentions it",
+  "claim": "Submitted for risk adjustment from this encounter: Essential hypertension",
+  "detail": {
+    "condition": "Essential hypertension",
+    "snomed_code": "59621000",
+    "date_of_service": "2011-07-30",
+    "source": "Synthea synthetic patient record"
+  },
+  "source_record": "SYNTHEA SYNTHETIC RECORD \u2014 encounter 2011-07-30\nVisit type: Encounter for check up\nReason for visit: Gingivitis\n\nProcedures performed:\n  - Dental consultation and report (reason: Gingivitis)\n  - Dental care (reason: Gingivitis)\n  - Removal of supragingival plaque and calculus from all teeth using dental instrument (reason: Gingivitis)\n  - Removal of subgingival plaque and calculus from all teeth using dental instrument (reason: Gingivitis)\n  - Examination of gingivae (reason: Gingivitis)\n  - Application of composite dental filling material to dentin of tooth following fracture of tooth (reason: Primary dental caries)\n  - Oral health education (reason: Gingivitis)",
+  "ground_truth": "not_supported"
+}

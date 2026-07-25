@@ -1,0 +1,14 @@
+{
+  "assertion_id": "synthea_not_433144002_7ad140",
+  "program": "radv",
+  "note": "Synthea public record \u00b7 Chronic kidney disease stage 3 \u00b7 a later encounter whose record never mentions it",
+  "claim": "Submitted for risk adjustment from this encounter: Chronic kidney disease stage 3",
+  "detail": {
+    "condition": "Chronic kidney disease stage 3",
+    "snomed_code": "433144002",
+    "date_of_service": "2014-04-07",
+    "source": "Synthea synthetic patient record"
+  },
+  "source_record": "SYNTHEA SYNTHETIC RECORD \u2014 encounter 2014-04-07\nVisit type: Encounter for check up\n\nMedications ordered:\n  - insulin isophane  human 70 UNT/ML / insulin  regular  human 30 UNT/ML Injectable Suspension [Humulin] (reason: Diabetes mellitus type 2)\n  - Hydrochlorothiazide 25 MG Oral Tablet (reason: Essential hypertension)\n  - 24 HR Metformin hydrochloride 500 MG Extended Release Oral Tablet (reason: Diabetes mellitus type 2)\n  - amLODIPine 2.5 MG Oral Tablet (reason: Essential hypertension)",
+  "ground_truth": "not_supported"
+}

@@ -1,0 +1,24 @@
+{
+  "assertion_id": "synthea_sup_271737000_6361e2",
+  "program": "radv",
+  "claim": "Submitted for risk adjustment from this encounter: Anemia",
+  "verdict": "insufficient",
+  "model_verdict": "insufficient",
+  "rationale": "The record documents a prenatal visit with a hemogram (CBC) and other routine screening tests performed, but no diagnosis of anemia is named, assessed, or treated anywhere in the encounter. A lab panel that could detect anemia is not the same as documentation of the condition being monitored or evaluated at this encounter.",
+  "evidence": [
+    {
+      "quote": "Hemogram  automated  with red blood cells  white blood cells  hemoglobin  hematocrit  indices  platelet count  and manual white blood cell differential (reason: Normal pregnancy)",
+      "why": "This is the only lab test that could relate to anemia, but its stated reason is 'Normal pregnancy', not anemia, and no anemia diagnosis or finding is documented anywhere in the record.",
+      "verified": true
+    }
+  ],
+  "needs_human": true,
+  "human_reason": "The record does not settle this. A human reviews the full chart before anything is changed.",
+  "policy_notes": [],
+  "model": "claude-sonnet-5",
+  "mode": "live",
+  "usage": {
+    "input_tokens": 1429,
+    "output_tokens": 273
+  }
+}

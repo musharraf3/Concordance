@@ -1,0 +1,14 @@
+{
+  "assertion_id": "synthea_sup_271737000_6361e2",
+  "program": "radv",
+  "note": "Synthea public record \u00b7 Anemia \u00b7 the encounter where this diagnosis was recorded",
+  "claim": "Submitted for risk adjustment from this encounter: Anemia",
+  "detail": {
+    "condition": "Anemia",
+    "snomed_code": "271737000",
+    "date_of_service": "2019-11-09",
+    "source": "Synthea synthetic patient record"
+  },
+  "source_record": "SYNTHEA SYNTHETIC RECORD \u2014 encounter 2019-11-09\nVisit type: Prenatal initial visit\nReason for visit: Normal pregnancy\n\nProcedures performed:\n  - Standard pregnancy test (reason: Normal pregnancy)\n  - Ultrasound scan for fetal viability (reason: Normal pregnancy)\n  - Evaluation of uterine fundal height (reason: Normal pregnancy)\n  - Auscultation of the fetal heart (reason: Normal pregnancy)\n  - Blood group typing (reason: Normal pregnancy)\n  - Hemogram  automated  with red blood cells  white blood cells  hemoglobin  hematocrit  indices  platelet count  and manual white blood cell differential (reason: Normal pregnancy)\n  - Hepatitis B surface antigen measurement (reason: Normal pregnancy)\n  - Human immunodeficiency virus antigen test (reason: Normal pregnancy)\n  - Chlamydia antigen test (reason: Normal pregnancy)\n  - Gonorrhea infection titer test (reason: Normal pregnancy)\n  - Syphilis infectious titer test (reason: Normal pregnancy)\n  - Urine culture (reason: Normal pregnancy)\n  - Cytopathology procedure  preparation of smear  genital source (reason: Normal pregnancy)\n  - Urine screening test for diabetes (reason: Normal pregnancy)\n  - Hepatitis C antibody  confirmatory test (reason: Normal pregnancy)\n  - Rubella screening test (reason: Normal pregnancy)\n  - Measurement of Varicella-zoster virus antibody (reason: Normal pregnancy)\n  - Skin test for tuberculosis  Tine test (reason: Normal pregnancy)\n  - Urinalysis  protein  qualitative (reason: Normal pregnancy)\n  - Physical examination procedure (reason: Normal pregnancy)",
+  "ground_truth": "supported"
+}

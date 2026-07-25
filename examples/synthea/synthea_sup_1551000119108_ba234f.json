@@ -1,0 +1,14 @@
+{
+  "assertion_id": "synthea_sup_1551000119108_ba234f",
+  "program": "radv",
+  "note": "Synthea public record \u00b7 Nonproliferative diabetic retinopathy due to type II diabetes mellitus \u00b7 the encounter where this diagnosis was recorded",
+  "claim": "Submitted for risk adjustment from this encounter: Nonproliferative diabetic retinopathy due to type II diabetes mellitus",
+  "detail": {
+    "condition": "Nonproliferative diabetic retinopathy due to type II diabetes mellitus",
+    "snomed_code": "1551000119108",
+    "date_of_service": "2020-10-08",
+    "source": "Synthea synthetic patient record"
+  },
+  "source_record": "SYNTHEA SYNTHETIC RECORD \u2014 encounter 2020-10-08\nVisit type: Ophthalmic examination and evaluation\nReason for visit: Diabetes mellitus type 2\n\nRecorded at this encounter:\n  - LogMAR visual acuity left eye: 0 {logmar}\n  - LogMAR visual acuity right eye: 0 {logmar}\n  - Left eye Intraocular pressure: 15.0 mm[Hg]\n  - Right eye Intraocular pressure: 15.0 mm[Hg]\n  - Left eye Diabetic retinopathy severity level by Ophthalmoscopy: Severe non-proliferative retinopathy\n  - Right eye Diabetic retinopathy severity level by Ophthalmoscopy: Severe non-proliferative retinopathy\n\nProcedures performed:\n  - History taking (reason: Diabetes mellitus type 2)\n  - Visual acuity testing\n  - Intraocular pressure test\n  - Ocular slit lamp examination (reason: Diabetes mellitus type 2)\n  - Indirect gonioscopy (reason: Diabetes mellitus type 2)\n  - Camera fundoscopy\n  - Diabetic retinal eye exam (reason: Diabetes mellitus type 2)\n\nMedications ordered:\n  - tropicamide 5 MG/ML Ophthalmic Solution",
+  "ground_truth": "supported"
+}

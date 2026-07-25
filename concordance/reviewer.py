@@ -121,7 +121,9 @@ def _extract(text: str) -> dict:
 
 def review(a: Assertion) -> tuple[dict, dict, str]:
     """Returns (parsed_json, usage, model_id)."""
-    data = _post({"model": MODEL, "max_tokens": 900, "system": SYSTEM,
+    # Real records carry more evidence than a hand-written vignette, so the
+    # model quotes more; too tight a cap truncates the JSON mid-string.
+    data = _post({"model": MODEL, "max_tokens": 1600, "system": SYSTEM,
                   "messages": [{"role": "user", "content": build_prompt(a)}]})
     text = next(b["text"] for b in data["content"] if b.get("type") == "text")
     usage = {"input_tokens": data["usage"]["input_tokens"],

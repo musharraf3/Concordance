@@ -1,0 +1,34 @@
+{
+  "assertion_id": "synthea_sup_44054006_0582e2",
+  "program": "radv",
+  "claim": "Submitted for risk adjustment from this encounter: Diabetes mellitus type 2",
+  "verdict": "insufficient",
+  "model_verdict": "insufficient",
+  "rationale": "The record shows lab results such as Hemoglobin A1c and glucose levels, but nowhere does it explicitly document a diagnosis of Diabetes mellitus type 2 or state that this condition was assessed, monitored, or treated at this encounter. The listed medications are tied to 'Essential hypertension,' not diabetes, and no diabetes-specific treatment or evaluation is documented.",
+  "evidence": [
+    {
+      "quote": "Hemoglobin A1c/Hemoglobin.total in Blood: 6.9 %",
+      "why": "Shows a lab value consistent with diabetes monitoring, but does not name or diagnose diabetes.",
+      "verified": true
+    },
+    {
+      "quote": "Glucose [Mass/volume] in Blood: 83.6 mg/dL",
+      "why": "Another lab value that could relate to diabetes but is not linked to any diagnosis or assessment of diabetes in the text.",
+      "verified": true
+    },
+    {
+      "quote": "amLODIPine 2.5 MG Oral Tablet (reason: Essential hypertension)",
+      "why": "Shows the only diagnosis explicitly tied to a treatment at this encounter, which is hypertension, not diabetes.",
+      "verified": true
+    }
+  ],
+  "needs_human": true,
+  "human_reason": "The record does not settle this. A human reviews the full chart before anything is changed.",
+  "policy_notes": [],
+  "model": "claude-sonnet-5",
+  "mode": "live",
+  "usage": {
+    "input_tokens": 1318,
+    "output_tokens": 727
+  }
+}

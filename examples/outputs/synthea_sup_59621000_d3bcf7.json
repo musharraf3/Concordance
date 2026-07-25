@@ -1,0 +1,39 @@
+{
+  "assertion_id": "synthea_sup_59621000_d3bcf7",
+  "program": "radv",
+  "claim": "Submitted for risk adjustment from this encounter: Essential hypertension",
+  "verdict": "supported",
+  "model_verdict": "supported",
+  "rationale": "The encounter record shows medications ordered specifically for the reason of Essential hypertension, indicating active treatment of the condition at this encounter, alongside elevated blood pressure readings recorded during the visit.",
+  "evidence": [
+    {
+      "quote": "Hydrochlorothiazide 25 MG Oral Tablet (reason: Essential hypertension)",
+      "why": "Shows a medication was actively ordered at this encounter to treat essential hypertension.",
+      "verified": true
+    },
+    {
+      "quote": "lisinopril 10 MG Oral Tablet (reason: Essential hypertension)",
+      "why": "Shows a second medication ordered at this encounter specifically for essential hypertension, confirming treatment.",
+      "verified": true
+    },
+    {
+      "quote": "Diastolic Blood Pressure: 108.0 mm[Hg]",
+      "why": "Elevated diastolic BP recorded at this encounter corroborates active monitoring of hypertension.",
+      "verified": true
+    },
+    {
+      "quote": "Systolic Blood Pressure: 165.0 mm[Hg]",
+      "why": "Elevated systolic BP recorded at this encounter corroborates active monitoring of hypertension.",
+      "verified": true
+    }
+  ],
+  "needs_human": false,
+  "human_reason": null,
+  "policy_notes": [],
+  "model": "claude-sonnet-5",
+  "mode": "live",
+  "usage": {
+    "input_tokens": 1445,
+    "output_tokens": 446
+  }
+}

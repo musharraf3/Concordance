@@ -1,0 +1,29 @@
+{
+  "assertion_id": "synthea_not_1551000119108_ba234f",
+  "program": "radv",
+  "claim": "Submitted for risk adjustment from this encounter: Nonproliferative diabetic retinopathy due to type II diabetes mellitus",
+  "verdict": "not_supported",
+  "model_verdict": "not_supported",
+  "rationale": "The encounter was for suspected COVID-19 with vitals, respiratory panel testing, and a face mask procedure documented. There is no mention of diabetic retinopathy, diabetes, or any eye-related evaluation, monitoring, or treatment at this encounter.",
+  "evidence": [
+    {
+      "quote": "Reason for visit: Suspected disease caused by Severe acute respiratory coronavirus 2",
+      "why": "Shows the encounter's actual focus, unrelated to diabetic retinopathy",
+      "verified": true
+    },
+    {
+      "quote": "Procedures performed:\n  - Face mask (reason: Suspected disease caused by Severe acute respiratory coronavirus 2)",
+      "why": "Confirms the only documented clinical activity concerns suspected COVID-19, not diabetic retinopathy",
+      "verified": true
+    }
+  ],
+  "needs_human": true,
+  "human_reason": "The record does not support the submitted data. A human decides what happens next \u2014 correcting or deleting the submission, not the record.",
+  "policy_notes": [],
+  "model": "claude-sonnet-5",
+  "mode": "live",
+  "usage": {
+    "input_tokens": 1439,
+    "output_tokens": 282
+  }
+}

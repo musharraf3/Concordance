@@ -1,0 +1,34 @@
+{
+  "assertion_id": "synthea_sup_431856006_c1e9a9",
+  "program": "radv",
+  "claim": "Submitted for risk adjustment from this encounter: Chronic kidney disease stage 2",
+  "verdict": "not_supported",
+  "model_verdict": "not_supported",
+  "rationale": "The encounter record contains only raw laboratory values (including a creatinine of 1.8 mg/dL and GFR of 84.0 mL/min/1.73m2), procedures, and medication orders. Nowhere in the record is Chronic kidney disease stage 2 named, diagnosed, assessed, or treated by a provider. The GFR value shown (84.0) is not even in the stage 2 CKD range, and no clinical interpretation or diagnosis tying these labs to CKD is documented. There is no evidence this condition was addressed as a diagnosis at this visit rather than being an inferred label from lab data alone.",
+  "evidence": [
+    {
+      "quote": "Creatinine [Mass/volume] in Serum or Plasma: 1.8 mg/dL",
+      "why": "Shows only a raw lab value, not a diagnostic assessment of CKD.",
+      "verified": true
+    },
+    {
+      "quote": "Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula: 84.0 mL/min/{1.73_m2}",
+      "why": "GFR value is documented without any accompanying diagnosis or staging of CKD; value of 84 does not correspond to stage 2 CKD range and no clinical assessment links it to CKD.",
+      "verified": true
+    },
+    {
+      "quote": "Medications ordered:\n  - insulin isophane  human 70 UNT/ML / insulin  regular  human 30 UNT/ML Injectable Suspension [Humulin] (reason: Prediabetes)\n  - amLODIPine 2.5 MG Oral Tablet (reason: Essential hypertension)",
+      "why": "The only listed treatment reasons at this encounter are Prediabetes and Essential hypertension; CKD is not cited as a reason for any treatment or monitoring.",
+      "verified": true
+    }
+  ],
+  "needs_human": true,
+  "human_reason": "The record does not support the submitted data. A human decides what happens next \u2014 correcting or deleting the submission, not the record.",
+  "policy_notes": [],
+  "model": "claude-sonnet-5",
+  "mode": "live",
+  "usage": {
+    "input_tokens": 1545,
+    "output_tokens": 1215
+  }
+}

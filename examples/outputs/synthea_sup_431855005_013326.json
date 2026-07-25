@@ -1,0 +1,29 @@
+{
+  "assertion_id": "synthea_sup_431855005_013326",
+  "program": "radv",
+  "claim": "Submitted for risk adjustment from this encounter: Chronic kidney disease stage 1",
+  "verdict": "insufficient",
+  "model_verdict": "insufficient",
+  "rationale": "The encounter record lists lab values (including creatinine and GFR) and various screenings/procedures, but does not mention Chronic kidney disease at all, nor is there any assessment, evaluation, monitoring, or treatment plan referencing CKD stage 1 or any CKD diagnosis. Lab values alone, without a documented diagnostic assessment, do not establish that the condition was addressed at this encounter.",
+  "evidence": [
+    {
+      "quote": "Creatinine [Mass/volume] in Serum or Plasma: 1.8 mg/dL",
+      "why": "Shows a lab result but no accompanying diagnosis, assessment, or plan referencing CKD.",
+      "verified": true
+    },
+    {
+      "quote": "Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula: 135.2 mL/min/{1.73_m2}",
+      "why": "A GFR value is recorded, but there is no diagnostic statement or clinical assessment linking it to CKD stage 1.",
+      "verified": true
+    }
+  ],
+  "needs_human": true,
+  "human_reason": "The record does not settle this. A human reviews the full chart before anything is changed.",
+  "policy_notes": [],
+  "model": "claude-sonnet-5",
+  "mode": "live",
+  "usage": {
+    "input_tokens": 1470,
+    "output_tokens": 644
+  }
+}

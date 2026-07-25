@@ -1,0 +1,29 @@
+{
+  "assertion_id": "synthea_sup_55822004_885c1e",
+  "program": "radv",
+  "claim": "Submitted for risk adjustment from this encounter: Hyperlipidemia",
+  "verdict": "insufficient",
+  "model_verdict": "insufficient",
+  "rationale": "The encounter includes lab results (elevated cholesterol, LDL, triglycerides) but there is no documentation that a provider assessed, diagnosed, evaluated, or treated hyperlipidemia at this visit. The labs alone, without an accompanying clinical assessment or diagnosis statement, do not establish that the condition was addressed as required for risk adjustment support.",
+  "evidence": [
+    {
+      "quote": "Cholesterol [Mass/volume] in Serum or Plasma: 265.3 mg/dL",
+      "why": "Shows an elevated lab value but no diagnostic assessment or plan referencing hyperlipidemia.",
+      "verified": true
+    },
+    {
+      "quote": "Triglyceride [Mass/volume] in Serum or Plasma: 305.8 mg/dL",
+      "why": "Another abnormal lab value, but again no clinical interpretation or treatment documented.",
+      "verified": true
+    }
+  ],
+  "needs_human": true,
+  "human_reason": "The record does not settle this. A human reviews the full chart before anything is changed.",
+  "policy_notes": [],
+  "model": "claude-sonnet-5",
+  "mode": "live",
+  "usage": {
+    "input_tokens": 1444,
+    "output_tokens": 545
+  }
+}

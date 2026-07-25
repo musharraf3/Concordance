@@ -1,0 +1,14 @@
+{
+  "assertion_id": "synthea_not_1551000119108_ba234f",
+  "program": "radv",
+  "note": "Synthea public record \u00b7 Nonproliferative diabetic retinopathy due to type II diabetes mellitus \u00b7 a later encounter whose record never mentions it",
+  "claim": "Submitted for risk adjustment from this encounter: Nonproliferative diabetic retinopathy due to type II diabetes mellitus",
+  "detail": {
+    "condition": "Nonproliferative diabetic retinopathy due to type II diabetes mellitus",
+    "snomed_code": "1551000119108",
+    "date_of_service": "2021-01-09",
+    "source": "Synthea synthetic patient record"
+  },
+  "source_record": "SYNTHEA SYNTHETIC RECORD \u2014 encounter 2021-01-09\nVisit type: Encounter for symptom\nReason for visit: Suspected disease caused by Severe acute respiratory coronavirus 2\n\nRecorded at this encounter:\n  - Body temperature: 39.8 Cel\n  - Respiratory rate: 34.3 /min\n  - Heart rate: 93.7 /min\n  - Oxygen saturation in Arterial blood: 75.6 %\n  - Diastolic Blood Pressure: 73.0 mm[Hg]\n  - Systolic Blood Pressure: 117.0 mm[Hg]\n  - Body Weight: 104.1 kg\n  - Influenza virus A RNA [Presence] in Respiratory system specimen by NAA with probe detection: Negative (qualifier value)\n  - Influenza virus B RNA [Presence] in Respiratory system specimen by NAA with probe detection: Negative (qualifier value)\n  - Respiratory syncytial virus RNA [Presence] in Respiratory system specimen by NAA with probe detection: Negative (qualifier value)\n  - Parainfluenza virus 1 RNA [Presence] in Respiratory system specimen by NAA with probe detection: Negative (qualifier value)\n  - Parainfluenza virus 2 RNA [Presence] in Respiratory system specimen by NAA with probe detection: Negative (qualifier value)\n  - Parainfluenza virus 3 RNA [Presence] in Respiratory system specimen by NAA with probe detection: Negative (qualifier value)\n  - Rhinovirus RNA [Presence] in Respiratory system specimen by NAA with probe detection: Negative (qualifier value)\n\nProcedures performed:\n  - Face mask (reason: Suspected disease caused by Severe acute respiratory coronavirus 2)",
+  "ground_truth": "not_supported"
+}

@@ -1,0 +1,29 @@
+{
+  "assertion_id": "synthea_sup_1551000119108_ba234f",
+  "program": "radv",
+  "claim": "Submitted for risk adjustment from this encounter: Nonproliferative diabetic retinopathy due to type II diabetes mellitus",
+  "verdict": "supported",
+  "model_verdict": "supported",
+  "rationale": "This ophthalmic encounter directly evaluated diabetic retinopathy status via ophthalmoscopy and dedicated diabetic retinal eye exam, with severity graded in both eyes, showing active assessment of the condition at this visit rather than a mere history mention.",
+  "evidence": [
+    {
+      "quote": "Left eye Diabetic retinopathy severity level by Ophthalmoscopy: Severe non-proliferative retinopathy",
+      "why": "Documents active clinical assessment/grading of nonproliferative diabetic retinopathy at this encounter.",
+      "verified": true
+    },
+    {
+      "quote": "Diabetic retinal eye exam (reason: Diabetes mellitus type 2)",
+      "why": "Shows a specific diagnostic procedure performed to evaluate diabetic retinopathy during this visit.",
+      "verified": true
+    }
+  ],
+  "needs_human": false,
+  "human_reason": null,
+  "policy_notes": [],
+  "model": "claude-sonnet-5",
+  "mode": "live",
+  "usage": {
+    "input_tokens": 1276,
+    "output_tokens": 282
+  }
+}

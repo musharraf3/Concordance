@@ -1,0 +1,18 @@
+{
+  "assertion_id": "synthea_sup_90781000119102_c1e9a9",
+  "program": "radv",
+  "claim": "Submitted for risk adjustment from this encounter: Microalbuminuria due to type 2 diabetes mellitus",
+  "verdict": "insufficient",
+  "model_verdict": "insufficient",
+  "rationale": "The encounter record contains lab and urinalysis results, procedures, and medications, but nowhere mentions albumin, microalbuminuria, or any diabetic kidney disease diagnosis, assessment, or treatment. There is no documentation linking this encounter to the submitted condition.",
+  "evidence": [],
+  "needs_human": true,
+  "human_reason": "The record does not settle this. A human reviews the full chart before anything is changed.",
+  "policy_notes": [],
+  "model": "claude-sonnet-5",
+  "mode": "live",
+  "usage": {
+    "input_tokens": 1565,
+    "output_tokens": 277
+  }
+}

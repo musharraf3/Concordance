@@ -1,0 +1,14 @@
+{
+  "assertion_id": "synthea_sup_59621000_d3bcf7",
+  "program": "radv",
+  "note": "Synthea public record \u00b7 Essential hypertension \u00b7 the encounter where this diagnosis was recorded",
+  "claim": "Submitted for risk adjustment from this encounter: Essential hypertension",
+  "detail": {
+    "condition": "Essential hypertension",
+    "snomed_code": "59621000",
+    "date_of_service": "2023-07-06",
+    "source": "Synthea synthetic patient record"
+  },
+  "source_record": "SYNTHEA SYNTHETIC RECORD \u2014 encounter 2023-07-06\nVisit type: General examination of patient\n\nRecorded at this encounter:\n  - Body Height: 177.7 cm\n  - Pain severity - 0-10 verbal numeric rating [Score] - Reported: 3.0 {score}\n  - Body Weight: 91.5 kg\n  - Body mass index: 29.0 kg/m2\n  - Diastolic Blood Pressure: 108.0 mm[Hg]\n  - Systolic Blood Pressure: 165.0 mm[Hg]\n  - Heart rate: 99.0 /min\n  - Respiratory rate: 12.0 /min\n  - Cholesterol [Mass/volume] in Serum or Plasma: 179.8 mg/dL\n  - Triglyceride [Mass/volume] in Serum or Plasma: 124.8 mg/dL\n  - Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay: 122.7 mg/dL\n  - Cholesterol in HDL [Mass/volume] in Serum or Plasma: 32.1 mg/dL\n  - Leukocytes [#/volume] in Blood by Automated count: 4.6 10*3/uL\n  - Erythrocytes [#/volume] in Blood by Automated count: 5.1 10*6/uL\n\nProcedures performed:\n  - Sleep apnea assessment (reason: Sleep disorder)\n  - Assessment of health and social care needs\n  - Assessment of anxiety\n  - Patient referral for dental care\n\nMedications ordered:\n  - Hydrochlorothiazide 25 MG Oral Tablet (reason: Essential hypertension)\n  - lisinopril 10 MG Oral Tablet (reason: Essential hypertension)\n  - Hydrochlorothiazide 25 MG Oral Tablet (reason: Essential hypertension)\n  - lisinopril 10 MG Oral Tablet (reason: Essential hypertension)",
+  "ground_truth": "supported"
+}

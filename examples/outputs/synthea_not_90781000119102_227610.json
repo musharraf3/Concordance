@@ -1,0 +1,18 @@
+{
+  "assertion_id": "synthea_not_90781000119102_227610",
+  "program": "radv",
+  "claim": "Submitted for risk adjustment from this encounter: Microalbuminuria due to type 2 diabetes mellitus",
+  "verdict": "not_supported",
+  "model_verdict": "not_supported",
+  "rationale": "The encounter record contains only vitals, screenings, and medications for unrelated conditions (renal transplant, hypertension). There is no mention of microalbuminuria, diabetes, or any renal/urine assessment being monitored, evaluated, or treated at this visit.",
+  "evidence": [],
+  "needs_human": true,
+  "human_reason": "The record does not support the submitted data. A human decides what happens next \u2014 correcting or deleting the submission, not the record.",
+  "policy_notes": [],
+  "model": "claude-sonnet-5",
+  "mode": "live",
+  "usage": {
+    "input_tokens": 1448,
+    "output_tokens": 114
+  }
+}

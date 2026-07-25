@@ -45,7 +45,29 @@ Concordance edits nothing, submits nothing, and generates no clinical documentat
 
 ![The reconciliation report: per-program agreement rates against CMS thresholds, and each case with its verdict, its quoted evidence, and its human-review routing](docs/report.png)
 
-## The nine cases
+## Tested against public data, not just my own examples
+
+Hand-written cases show what a tool does. Public data with labels shows whether it works. So the RADV path is also scored against **[Synthea](https://synthetichealth.github.io/synthea-sample-data/)** — freely downloadable synthetic patient records published by MITRE. Anyone can download the same 6 MB file, run `concordance/synthea.py`, and re-derive every case.
+
+The labels come from the data's own structure rather than my reading: every Synthea table carries an `ENCOUNTER` foreign key, so the records themselves say which visit a diagnosis belongs to.
+
+```bash
+python evals/run_synthea.py --offline     # replay the committed run
+```
+
+**Result: 8 of 8 unsupported diagnoses caught — zero let through.** These are codes the patient genuinely carries, billed off a later visit whose record never mentions them: a diabetic kidney disorder on a dental cleaning, retinopathy on a COVID symptom visit, epilepsy on an encounter that never touches it. That's the classic RADV history-list failure, and it's the direction that costs money, because an unsupported code that ships becomes an extrapolated audit finding.
+
+### The part where the data was wrong and the model wasn't
+
+The other eight cases are diagnoses Synthea links *to* the encounter shown — which I initially treated as "the chart backs this up." The tool flagged six of them anyway. I assumed it was being over-cautious. It wasn't.
+
+One is a type 2 diabetes code on a general exam whose only diabetes-related content is an HbA1c of 6.9%. No assessment. No plan. No diabetes medication — the only prescription written that day is for hypertension. Under the standard this tool was given (monitored, evaluated, assessed, or treated), a lone lab value is not support, and a RADV coder would be within their rights to strike it.
+
+**Synthea's encounter link records where a diagnosis was entered, not whether the visit documented it.** Those are different claims, and I'd conflated them. The same mistake bit me in the opposite direction while building the negatives: my first pass labeled a diabetic-retinopathy code "unsupported" at an eye exam that explicitly graded the retinopathy — the foreign key pointed elsewhere, so my rule called it unsupported even though the record plainly said otherwise. That's why the negative cases now also have to survive a text check: none of the diagnosis's distinctive words may appear anywhere in the record. A label I can't defend is worse than no label.
+
+So only the first group is scored. It's the smaller claim, and it's the one that holds.
+
+## The nine hand-written cases
 
 Three per program, and deliberately not binary — the interesting answers are the ambiguous ones. A diabetes HCC genuinely worked up at the encounter (backed up). A CHF code appearing only in a dermatologist's history list, never addressed (the classic RADV failure). CKD with an abnormal lab reviewed but no assessment or plan — honestly *unclear*, and saying so is the right answer. VTE prophylaxis given two days late. A measure exclusion claimed with no documented reason. An authorization for a left shoulder against an operative report for the right.
 
@@ -55,7 +77,9 @@ Nine cases, three programs, one live run: **6 cents**.
 
 ## Honest limits
 
-Reading comprehension against a short, clean note is the easy version of this problem. Real charts are hundreds of pages of scanned faxes, templated boilerplate, and copy-forward text where the same phrase appears in six places with different dates — retrieval and de-duplication become the hard part long before judgment does. The measure logic here is simplified for demonstration; real eCQM specifications are far more intricate, and RADV has procedural detail this ignores entirely. Nine cases prove the pattern, not the performance. And the fuzzy quote-verification threshold is a knob I picked, not a validated parameter.
+Reading comprehension against a short, clean record is the easy version of this problem. Real charts are hundreds of pages of scanned faxes, templated boilerplate, and copy-forward text where the same phrase appears in six places with different dates — retrieval and de-duplication become the hard part long before judgment does. Synthea helps with provenance but not with that: its records are structured and tidy, with no narrative notes, which is exactly the part that makes real charts hard.
+
+Twenty-five cases across two sources prove a pattern, not a performance number. The measure logic is simplified; real eCQM specifications are far more intricate, and RADV has procedural detail this ignores entirely. The fuzzy quote-verification threshold is a knob I picked, not a validated parameter. And as the section above shows, my labels needed two corrections before they were defensible — which is itself the argument for testing against data you didn't write.
 
 What I'd defend: the architecture. Make the model quote the record, verify the quote in code, treat unverifiable output as unreliable by default, and put a human on every disagreement.
 
