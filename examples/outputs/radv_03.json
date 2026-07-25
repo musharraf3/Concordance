@@ -1,0 +1,34 @@
+{
+  "assertion_id": "radv_03",
+  "program": "radv",
+  "claim": "Submitted for risk adjustment: chronic kidney disease, stage 4",
+  "verdict": "not_supported",
+  "model_verdict": "not_supported",
+  "rationale": "The encounter note documents only hypertension in the Assessment and Plan; chronic kidney disease is never named, diagnosed, or addressed in any plan of care at this visit. Although labs showing reduced eGFR are reviewed, they are not linked to a CKD assessment, monitoring plan, or treatment\u2014this does not meet the standard of the condition being monitored, evaluated, assessed, or treated at the encounter.",
+  "evidence": [
+    {
+      "quote": "Assessment: Hypertension, stable on current regimen.",
+      "why": "The only diagnosis assessed at this visit is hypertension; CKD is not listed as an assessed condition.",
+      "verified": true
+    },
+    {
+      "quote": "Plan: Continue lisinopril 20 mg daily and amlodipine 5 mg daily. Refills sent. Return in three months, sooner if symptoms.",
+      "why": "The plan addresses only hypertension management; there is no plan, order, or follow-up specific to kidney disease.",
+      "verified": true
+    },
+    {
+      "quote": "Recent labs reviewed: creatinine 2.1, eGFR 28.",
+      "why": "Lab values consistent with reduced renal function are noted, but they are not tied to any diagnostic statement, assessment, or treatment of CKD.",
+      "verified": true
+    }
+  ],
+  "needs_human": true,
+  "human_reason": "The record does not support the submitted data. A human decides what happens next \u2014 correcting or deleting the submission, not the record.",
+  "policy_notes": [],
+  "model": "claude-sonnet-5",
+  "mode": "live",
+  "usage": {
+    "input_tokens": 1015,
+    "output_tokens": 853
+  }
+}

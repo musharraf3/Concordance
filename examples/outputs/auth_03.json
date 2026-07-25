@@ -1,0 +1,34 @@
+{
+  "assertion_id": "auth_03",
+  "program": "prior_auth_api",
+  "claim": "Authorization data exchanged: approved 12 physical therapy visits, valid 2026-06-01 through 2026-09-01, 12 visits furnished",
+  "verdict": "insufficient",
+  "model_verdict": "insufficient",
+  "rationale": "The discharge summary describes a physical therapy episode (twice weekly from 06/08/2026 to discharge on 08/28/2026 with two cancellations) but does not state any authorization details such as an authorization ID, number of approved visits, valid date range, or exact count of visits furnished. There is no way to confirm or contradict the submitted '12 visits approved/furnished' or the 'valid 2026-06-01 through 2026-09-01' window from this text.",
+  "evidence": [
+    {
+      "quote": "patient attended therapy twice weekly beginning 06/08/2026.",
+      "why": "Shows therapy frequency and start date but does not give a total visit count or authorization period.",
+      "verified": true
+    },
+    {
+      "quote": "Attendance: patient was seen regularly through the episode with two cancellations, both rescheduled.",
+      "why": "Indicates attendance pattern but does not specify the exact number of visits completed.",
+      "verified": true
+    },
+    {
+      "quote": "Discharge: goals met, discharged to home exercise program on 08/28/2026.",
+      "why": "Gives discharge date but no authorization ID, approved visit count, or valid-through date matching the submitted data.",
+      "verified": true
+    }
+  ],
+  "needs_human": true,
+  "human_reason": "The record does not settle this. A human reviews the full chart before anything is changed.",
+  "policy_notes": [],
+  "model": "claude-sonnet-5",
+  "mode": "live",
+  "usage": {
+    "input_tokens": 1006,
+    "output_tokens": 528
+  }
+}

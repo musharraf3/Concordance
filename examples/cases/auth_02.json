@@ -1,0 +1,12 @@
+{
+  "assertion_id": "auth_02",
+  "program": "prior_auth_api",
+  "note": "Laterality mismatch — the authorization says left, the operative report says right; a denial waiting to happen",
+  "claim": "Authorization data exchanged: approved left shoulder arthroscopic rotator cuff repair, valid 2026-02-15 through 2026-05-15, service furnished 2026-03-20",
+  "detail": {
+    "authorization_id": "SYN-AUTH-4102",
+    "approved_service": "arthroscopic rotator cuff repair, left shoulder",
+    "valid_through": "2026-05-15"
+  },
+  "source_record": "SYNTHETIC OPERATIVE REPORT — 03/20/2026\n\nPreoperative diagnosis: full-thickness rotator cuff tear, right shoulder.\nPostoperative diagnosis: same.\nProcedure performed: right shoulder arthroscopy with rotator cuff repair and subacromial decompression.\n\nIndications: 57-year-old with right shoulder pain and weakness for nine months following a fall. MRI demonstrates full-thickness supraspinatus tear with retraction. Failed physical therapy and injection.\n\nSurgeon: SYNTHETIC PROVIDER, MD. Anesthesia: general with interscalene block. No complications."
+}

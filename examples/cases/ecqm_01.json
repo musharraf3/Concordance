@@ -1,0 +1,12 @@
+{
+  "assertion_id": "ecqm_01",
+  "program": "ecqm_validation",
+  "note": "Venous thromboembolism prophylaxis given on day of admission — abstractor should reproduce the numerator",
+  "claim": "Submitted in QRDA: patient met the numerator — VTE prophylaxis administered the day of or day after hospital admission",
+  "detail": {
+    "measure": "SYNTHETIC VTE prophylaxis measure (demo)",
+    "data_element": "numerator — prophylaxis administered day of or day after admission",
+    "admission_date": "2026-02-14"
+  },
+  "source_record": "SYNTHETIC INPATIENT RECORD — admitted 02/14/2026 0930\n\nAdmission H&P (02/14/2026 1040): 68-year-old admitted with community-acquired pneumonia. Ambulatory at baseline, now requiring oxygen. Padua prediction score 5 — high VTE risk. No active bleeding, no anticoagulation contraindication.\n\nOrders (02/14/2026 1105): enoxaparin 40 mg subcutaneous daily, start today.\n\nMedication administration record: enoxaparin 40 mg subcutaneous given 02/14/2026 at 1330, nurse initials on file. Subsequent daily doses documented 02/15 and 02/16.\n\nProgress note (02/15/2026): oxygen requirement improving. Continue antibiotics and prophylaxis."
+}

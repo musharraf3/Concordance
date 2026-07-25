@@ -1,0 +1,29 @@
+{
+  "assertion_id": "ecqm_01",
+  "program": "ecqm_validation",
+  "claim": "Submitted in QRDA: patient met the numerator \u2014 VTE prophylaxis administered the day of or day after hospital admission",
+  "verdict": "supported",
+  "model_verdict": "supported",
+  "rationale": "Admission was 02/14/2026. The MAR documents enoxaparin 40 mg subcutaneous actually administered on 02/14/2026, the day of admission, satisfying the numerator definition of prophylaxis given day of or day after admission.",
+  "evidence": [
+    {
+      "quote": "admitted 02/14/2026 0930",
+      "why": "Establishes admission date for numerator window calculation.",
+      "verified": true
+    },
+    {
+      "quote": "enoxaparin 40 mg subcutaneous given 02/14/2026 at 1330, nurse initials on file",
+      "why": "Documents actual administration of VTE prophylaxis on the day of admission.",
+      "verified": true
+    }
+  ],
+  "needs_human": false,
+  "human_reason": null,
+  "policy_notes": [],
+  "model": "claude-sonnet-5",
+  "mode": "live",
+  "usage": {
+    "input_tokens": 1038,
+    "output_tokens": 223
+  }
+}

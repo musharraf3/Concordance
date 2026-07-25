@@ -1,0 +1,1 @@
+﻿# Intentionally empty: Concordance runs on the Python standard library only.

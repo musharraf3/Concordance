@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>One question, three audits</title>
+<style>
+*{box-sizing:border-box;margin:0}
+body{font-family:'Segoe UI',system-ui,Arial,sans-serif;background:#eef1f5;padding:26px 30px;color:#1a202c}
+h1{font-size:22px;color:#0f5c8c;margin-bottom:3px}
+.sub{font-size:13.5px;color:#5a6472;margin-bottom:18px}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:18px}
+.p{background:#fff;border:1px solid #e2e8f0;border-radius:11px;padding:13px 15px;border-top:4px solid #0f5c8c}
+.p .who{font-size:10.5px;text-transform:uppercase;letter-spacing:.06em;color:#5a6472;font-weight:700}
+.p .q{font-size:14.5px;font-weight:700;margin-top:6px;line-height:1.35}
+.p .when{font-size:11.5px;color:#5a6472;margin-top:7px;line-height:1.45}
+.same{text-align:center;font-size:15px;font-weight:700;color:#0f5c8c;background:#e8f1f8;border:1.5px solid #0f5c8c;
+border-radius:10px;padding:9px;margin-bottom:18px}
+.case{display:grid;grid-template-columns:1fr 52px 1fr;align-items:start;gap:0}
+.lbl{font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-bottom:7px}
+.left .lbl{color:#6b7280}.right .lbl{color:#0f5c8c}
+.paper{background:#fdfdfb;border:1px solid #cfd4dc;box-shadow:0 2px 8px rgba(16,24,40,.09);padding:16px 18px;
+font-family:Consolas,'Courier New',monospace;font-size:11.5px;line-height:1.65;color:#2b2f36}
+.paper .h{font-weight:700;border-bottom:1px solid #9aa1ab;padding-bottom:5px;margin-bottom:8px;font-size:11px;letter-spacing:.03em}
+.paper .hl{background:#ffe8e6;font-weight:700;padding:0 3px}
+.mid{display:flex;align-items:center;justify-content:center;min-height:150px}
+.mid .a{font-size:28px;color:#0f5c8c;font-weight:700}
+.out{background:#f5f7fa;border:1px solid #e2e8f0;border-radius:11px;padding:14px 16px}
+.badge{display:inline-block;font-size:10px;font-weight:700;letter-spacing:.04em;padding:2px 9px;border-radius:999px;
+text-transform:uppercase;background:#fdecea;color:#b42318}
+.badge.ok{background:#e8f5ec;color:#1a7f37}
+.badge.code{background:#102a43;color:#fff}
+.out .v{font-size:15px;font-weight:700;margin:2px 0 8px}
+.q2{background:#fff;border:1px solid #e2e8f0;border-left:3px solid #0f5c8c;border-radius:7px;padding:8px 11px;
+margin-top:7px;font-size:12.5px}
+.q2 .t{font-style:italic}
+.q2 .w{color:#5a6472;font-size:11.5px;margin-top:3px}
+.hum{background:#fff8e5;border:1.5px solid #9a6700;color:#9a6700;border-radius:8px;padding:8px 11px;
+font-size:12px;font-weight:600;margin-top:9px}
+.cap{font-size:12.5px;margin-top:9px;line-height:1.45}
+.left .cap{color:#6b7280}.right .cap{color:#0f5c8c;font-weight:600}
+footer{margin-top:16px;font-size:10.5px;color:#8a919c;text-align:center}
+</style></head><body>
+
+<h1>Three Medicare audits. Three contractors. Three deadlines. One question.</h1>
+<div class="sub">All of them are asking whether your structured data agrees with the chart behind it · github.com/musharraf3/Concordance</div>
+
+<div class="three">
+  <div class="p"><div class="who">RADV · risk adjustment</div>
+    <div class="q">Does the chart back up the diagnosis you billed?</div>
+    <div class="when">Now annual for every MA contract, with findings extrapolated across the whole book.</div></div>
+  <div class="p"><div class="who">eCQM validation · CDAC</div>
+    <div class="q">Does the chart back up the quality data you reported?</div>
+    <div class="when">8 charts a quarter re-abstracted by hand. Below 75% agreement, you lose your annual payment update.</div></div>
+  <div class="p"><div class="who">Prior auth · CMS-0057-F</div>
+    <div class="q">Does the chart match the authorization on file?</div>
+    <div class="when">Payer APIs go live January 1, 2027 — the exchange becomes structured, and checkable.</div></div>
+</div>
+
+<div class="same">Same question, three costumes. So I built one engine that answers it — and shows its work.</div>
+
+<div class="case">
+  <div class="left">
+    <div class="lbl">What the operative report says</div>
+    <div class="paper">
+      <div class="h">SYNTHETIC OPERATIVE REPORT — 03/20/2026</div>
+      Preoperative diagnosis: full-thickness rotator cuff tear, <span class="hl">right shoulder</span>.<br>
+      Procedure performed: <span class="hl">right shoulder</span> arthroscopy with rotator cuff repair and subacromial decompression.<br><br>
+      Indications: 57-year-old with right shoulder pain and weakness for nine months following a fall.
+    </div>
+    <div class="cap">The authorization on file approved a <b>LEFT</b> shoulder repair. A human skimming a stack of these catches it on a good day.</div>
+  </div>
+
+  <div class="mid"><div class="a">→</div></div>
+
+  <div class="right">
+    <div class="lbl">What Concordance returns</div>
+    <div class="out">
+      <span class="badge">The chart says otherwise</span>
+      <div class="v">Authorization: left shoulder. Record: right shoulder.</div>
+      <div class="q2"><span class="badge ok">found in the record</span>
+        <div class="t">“Procedure performed: right shoulder arthroscopy with rotator cuff repair and subacromial decompression.”</div>
+        <div class="w">Confirms the procedure furnished was on the right shoulder, not the left as authorized.</div></div>
+      <div class="hum">⚠ Sent to a human. Concordance changes nothing and submits nothing — it decides what a person needs to look at.</div>
+      <div style="margin-top:9px;font-size:11.5px;color:#5a6472">
+        <span class="badge code">checked in code</span> every quote is verified against the source record — a verdict that can't point at real text is downgraded, not trusted.</div>
+    </div>
+    <div class="cap">Nine synthetic cases across all three audits ran for 6 cents. The AI reads; deterministic code decides whether to believe it.</div>
+  </div>
+</div>
+
+<footer>All records, claims, measures, and authorizations are synthetic. Simplified for demonstration — not coding, compliance, or legal advice.</footer>
+</body></html>

@@ -1,0 +1,29 @@
+{
+  "assertion_id": "auth_01",
+  "program": "prior_auth_api",
+  "claim": "Authorization data exchanged: approved right total knee arthroplasty, valid 2026-04-01 through 2026-06-30, service furnished 2026-05-12",
+  "verdict": "insufficient",
+  "model_verdict": "insufficient",
+  "rationale": "The operative report confirms that a right total knee arthroplasty was performed on 2026-05-12, matching the submitted 'service furnished' date and approved_service description. However, the record contains no information about an authorization, its ID, approval status, or the validity period (2026-04-01 through 2026-06-30). There is nothing in the operative report referencing authorization SYN-AUTH-3311 or any approval process, so the authorization-specific details cannot be confirmed or contradicted.",
+  "evidence": [
+    {
+      "quote": "Procedure performed: right total knee arthroplasty, cemented.",
+      "why": "Confirms the service furnished matches the submitted approved_service and date of surgery.",
+      "verified": true
+    },
+    {
+      "quote": "SYNTHETIC OPERATIVE REPORT \u2014 05/12/2026",
+      "why": "Confirms the date of service furnished matches the submitted date, but provides no authorization details.",
+      "verified": true
+    }
+  ],
+  "needs_human": true,
+  "human_reason": "The record does not settle this. A human reviews the full chart before anything is changed.",
+  "policy_notes": [],
+  "model": "claude-sonnet-5",
+  "mode": "live",
+  "usage": {
+    "input_tokens": 1013,
+    "output_tokens": 495
+  }
+}

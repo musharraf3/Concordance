@@ -1,0 +1,34 @@
+{
+  "assertion_id": "radv_01",
+  "program": "radv",
+  "claim": "Submitted for risk adjustment: diabetes mellitus with diabetic polyneuropathy",
+  "verdict": "supported",
+  "model_verdict": "supported",
+  "rationale": "The record documents diabetic peripheral polyneuropathy as actively evaluated and confirmed on exam at this encounter, with objective findings (monofilament testing, diminished reflexes) and treatment initiated (duloxetine) specifically for the neuropathy, alongside management of the diabetes itself (metformin increase, A1c recheck), by an endocrinology provider in a face-to-face visit.",
+  "evidence": [
+    {
+      "quote": "Type 2 diabetes mellitus, uncontrolled, with diabetic peripheral polyneuropathy confirmed on exam today.",
+      "why": "Explicitly documents the diagnosis as assessed/confirmed at this encounter, not merely carried forward.",
+      "verified": true
+    },
+    {
+      "quote": "Monofilament testing shows reduced sensation at four of ten sites bilaterally. Ankle reflexes diminished.",
+      "why": "Objective evaluation findings supporting active assessment of the neuropathy.",
+      "verified": true
+    },
+    {
+      "quote": "Start duloxetine 30 mg nightly for neuropathic pain.",
+      "why": "Demonstrates treatment directed at the diabetic neuropathy at this visit.",
+      "verified": true
+    }
+  ],
+  "needs_human": false,
+  "human_reason": null,
+  "policy_notes": [],
+  "model": "claude-sonnet-5",
+  "mode": "live",
+  "usage": {
+    "input_tokens": 1097,
+    "output_tokens": 393
+  }
+}

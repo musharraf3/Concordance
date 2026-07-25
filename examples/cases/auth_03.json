@@ -1,0 +1,12 @@
+{
+  "assertion_id": "auth_03",
+  "program": "prior_auth_api",
+  "note": "Record shows the visits happened but never states how many were authorized — the data can't be reconciled from this record alone",
+  "claim": "Authorization data exchanged: approved 12 physical therapy visits, valid 2026-06-01 through 2026-09-01, 12 visits furnished",
+  "detail": {
+    "authorization_id": "SYN-AUTH-5580",
+    "approved_service": "outpatient physical therapy, 12 visits",
+    "valid_through": "2026-09-01"
+  },
+  "source_record": "SYNTHETIC THERAPY DISCHARGE SUMMARY — 08/28/2026\n\nReferral: outpatient physical therapy for post-operative right knee rehabilitation.\n\nCourse: patient attended therapy twice weekly beginning 06/08/2026. Progressed from 45 degrees to 118 degrees of active flexion. Quadriceps strength improved from 3+/5 to 5/5. Independent with home exercise program and community ambulation without assistive device.\n\nAttendance: patient was seen regularly through the episode with two cancellations, both rescheduled.\n\nDischarge: goals met, discharged to home exercise program on 08/28/2026.\n\nTherapist: SYNTHETIC PROVIDER, PT."
+}

@@ -1,0 +1,29 @@
+{
+  "assertion_id": "auth_02",
+  "program": "prior_auth_api",
+  "claim": "Authorization data exchanged: approved left shoulder arthroscopic rotator cuff repair, valid 2026-02-15 through 2026-05-15, service furnished 2026-03-20",
+  "verdict": "not_supported",
+  "model_verdict": "not_supported",
+  "rationale": "The operative report documents a right shoulder rotator cuff repair, not left shoulder as submitted in the authorization data. The service furnished on 2026-03-20 does not match the approved left shoulder procedure.",
+  "evidence": [
+    {
+      "quote": "Preoperative diagnosis: full-thickness rotator cuff tear, right shoulder.",
+      "why": "Shows the actual diagnosis and side treated was right shoulder, contradicting the submitted left shoulder authorization.",
+      "verified": true
+    },
+    {
+      "quote": "Procedure performed: right shoulder arthroscopy with rotator cuff repair and subacromial decompression.",
+      "why": "Confirms the procedure furnished was on the right shoulder, not the left shoulder as stated in the submitted authorization data.",
+      "verified": true
+    }
+  ],
+  "needs_human": true,
+  "human_reason": "The record does not support the submitted data. A human decides what happens next \u2014 correcting or deleting the submission, not the record.",
+  "policy_notes": [],
+  "model": "claude-sonnet-5",
+  "mode": "live",
+  "usage": {
+    "input_tokens": 1005,
+    "output_tokens": 267
+  }
+}

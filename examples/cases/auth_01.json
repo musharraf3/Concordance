@@ -1,0 +1,12 @@
+{
+  "assertion_id": "auth_01",
+  "program": "prior_auth_api",
+  "note": "Authorization and record agree — right service, right side, within the approved window",
+  "claim": "Authorization data exchanged: approved right total knee arthroplasty, valid 2026-04-01 through 2026-06-30, service furnished 2026-05-12",
+  "detail": {
+    "authorization_id": "SYN-AUTH-3311",
+    "approved_service": "total knee arthroplasty, right",
+    "valid_through": "2026-06-30"
+  },
+  "source_record": "SYNTHETIC OPERATIVE REPORT — 05/12/2026\n\nPreoperative diagnosis: end-stage osteoarthritis, right knee.\nPostoperative diagnosis: same.\nProcedure performed: right total knee arthroplasty, cemented.\n\nIndications: 69-year-old with progressive right knee pain, failed six months of conservative management including physical therapy, NSAIDs, and corticosteroid injection. Weight-bearing radiographs show bone-on-bone medial compartment narrowing.\n\nSurgeon: SYNTHETIC PROVIDER, MD. Anesthesia: spinal. Estimated blood loss: 150 mL. No complications. Patient to post-anesthesia care unit in stable condition."
+}

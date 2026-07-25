@@ -1,0 +1,12 @@
+{
+  "assertion_id": "radv_01",
+  "program": "radv",
+  "note": "Diabetes with complications, genuinely worked up at this visit — should reconcile as supported",
+  "claim": "Submitted for risk adjustment: diabetes mellitus with diabetic polyneuropathy",
+  "detail": {
+    "hcc_label": "Diabetes with chronic complications",
+    "date_of_service": "2026-03-11",
+    "provider_type": "endocrinology, face-to-face office visit"
+  },
+  "source_record": "SYNTHETIC OFFICE NOTE — 03/11/2026 — Endocrinology\n\nSubjective: 64-year-old returns for diabetes follow-up. Reports burning and numbness in both feet, worse at night, present about eight months and now interfering with sleep.\n\nObjective: A1c 8.4% (up from 7.9%). Monofilament testing shows reduced sensation at four of ten sites bilaterally. Ankle reflexes diminished. Feet without ulceration; pulses intact.\n\nAssessment: Type 2 diabetes mellitus, uncontrolled, with diabetic peripheral polyneuropathy confirmed on exam today.\n\nPlan: Increase metformin to 1000 mg twice daily. Start duloxetine 30 mg nightly for neuropathic pain. Podiatry referral for diabetic foot care. Recheck A1c in three months.\n\nElectronically signed by SYNTHETIC PROVIDER, MD, 03/11/2026."
+}

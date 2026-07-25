@@ -1,0 +1,12 @@
+{
+  "assertion_id": "ecqm_02",
+  "program": "ecqm_validation",
+  "note": "Timing failure — prophylaxis was given, but two days late; the submitted numerator disagrees with the record",
+  "claim": "Submitted in QRDA: patient met the numerator — VTE prophylaxis administered the day of or day after hospital admission",
+  "detail": {
+    "measure": "SYNTHETIC VTE prophylaxis measure (demo)",
+    "data_element": "numerator — prophylaxis administered day of or day after admission",
+    "admission_date": "2026-06-03"
+  },
+  "source_record": "SYNTHETIC INPATIENT RECORD — admitted 06/03/2026 1815\n\nAdmission H&P (06/03/2026 1930): 74-year-old admitted with acute diverticulitis. NPO, IV fluids and antibiotics started. Note documents moderate VTE risk; prophylaxis deferred pending surgical evaluation for possible operative intervention.\n\nSurgery consult (06/04/2026 1400): recommends continued medical management, no operation planned at this time.\n\nOrders (06/05/2026 0800): heparin 5000 units subcutaneous every 8 hours, start now.\n\nMedication administration record: heparin 5000 units given 06/05/2026 at 0915, then per schedule.\n\nProgress note (06/06/2026): tolerating clear liquids, pain improved."
+}

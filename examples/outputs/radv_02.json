@@ -1,0 +1,29 @@
+{
+  "assertion_id": "radv_02",
+  "program": "radv",
+  "claim": "Submitted for risk adjustment: chronic systolic congestive heart failure",
+  "verdict": "not_supported",
+  "model_verdict": "not_supported",
+  "rationale": "The CHF diagnosis appears only in the Past Medical History list at this dermatology visit. The assessment and plan address only actinic keratosis; there is no evidence CHF was evaluated, monitored, assessed, or treated at this encounter.",
+  "evidence": [
+    {
+      "quote": "Past Medical History: hypertension, chronic systolic CHF, hyperlipidemia, prior cholecystectomy.",
+      "why": "Shows CHF listed only as part of past medical history, not addressed in the encounter.",
+      "verified": true
+    },
+    {
+      "quote": "Assessment: Actinic keratosis, left forearm.",
+      "why": "The only condition assessed at this visit is actinic keratosis; CHF is not mentioned in the assessment or plan.",
+      "verified": true
+    }
+  ],
+  "needs_human": true,
+  "human_reason": "The record does not support the submitted data. A human decides what happens next \u2014 correcting or deleting the submission, not the record.",
+  "policy_notes": [],
+  "model": "claude-sonnet-5",
+  "mode": "live",
+  "usage": {
+    "input_tokens": 1031,
+    "output_tokens": 258
+  }
+}

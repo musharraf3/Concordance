@@ -1,0 +1,12 @@
+{
+  "assertion_id": "radv_03",
+  "program": "radv",
+  "note": "Ambiguous — CKD mentioned with a lab value but no assessment or plan; the honest answer is insufficient",
+  "claim": "Submitted for risk adjustment: chronic kidney disease, stage 4",
+  "detail": {
+    "hcc_label": "Chronic kidney disease, severe (stage 4)",
+    "date_of_service": "2026-05-19",
+    "provider_type": "internal medicine, face-to-face office visit"
+  },
+  "source_record": "SYNTHETIC OFFICE NOTE — 05/19/2026 — Internal Medicine\n\nSubjective: 78-year-old here for medication refills and a blood pressure check. No new complaints. Denies edema, dyspnea, or change in urination.\n\nObjective: BP 138/78, weight stable. Recent labs reviewed: creatinine 2.1, eGFR 28. Potassium 4.6.\n\nAssessment: Hypertension, stable on current regimen.\n\nPlan: Continue lisinopril 20 mg daily and amlodipine 5 mg daily. Refills sent. Return in three months, sooner if symptoms.\n\nElectronically signed by SYNTHETIC PROVIDER, MD, 05/19/2026."
+}

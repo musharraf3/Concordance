@@ -1,0 +1,12 @@
+{
+  "assertion_id": "radv_02",
+  "program": "radv",
+  "note": "Classic RADV failure — condition appears only in the history list, never addressed at the encounter",
+  "claim": "Submitted for risk adjustment: chronic systolic congestive heart failure",
+  "detail": {
+    "hcc_label": "Congestive heart failure",
+    "date_of_service": "2026-04-02",
+    "provider_type": "dermatology, face-to-face office visit"
+  },
+  "source_record": "SYNTHETIC OFFICE NOTE — 04/02/2026 — Dermatology\n\nPast Medical History: hypertension, chronic systolic CHF, hyperlipidemia, prior cholecystectomy.\n\nSubjective: 71-year-old presents for evaluation of a scaly lesion on the left forearm present for three months, occasionally itchy, no bleeding.\n\nObjective: 8 mm erythematous scaly plaque on the left dorsal forearm. No lymphadenopathy. Remainder of skin exam unremarkable.\n\nAssessment: Actinic keratosis, left forearm.\n\nPlan: Cryotherapy performed today. Sun protection counseling. Return in six months for full skin survey.\n\nElectronically signed by SYNTHETIC PROVIDER, MD, 04/02/2026."
+}

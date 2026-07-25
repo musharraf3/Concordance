@@ -1,0 +1,12 @@
+{
+  "assertion_id": "ecqm_03",
+  "program": "ecqm_validation",
+  "note": "Exclusion claimed but the record never documents the reason — insufficient, the most common abstraction dispute",
+  "claim": "Submitted in QRDA: patient excluded from the denominator — documented medical reason for no VTE prophylaxis",
+  "detail": {
+    "measure": "SYNTHETIC VTE prophylaxis measure (demo)",
+    "data_element": "denominator exclusion — documented medical reason prophylaxis not given",
+    "admission_date": "2026-01-22"
+  },
+  "source_record": "SYNTHETIC INPATIENT RECORD — admitted 01/22/2026 1120\n\nAdmission H&P (01/22/2026 1245): 59-year-old admitted for observation after syncope. Vitals stable. Hemoglobin 11.8. Platelets 96. No prophylaxis ordered at this time.\n\nProgress note (01/23/2026): telemetry unremarkable overnight. Cardiology recommends outpatient event monitor. No prophylaxis ordered.\n\nDischarge summary (01/23/2026 1600): syncope, presumed vasovagal. Discharged home in stable condition with cardiology follow-up in two weeks."
+}

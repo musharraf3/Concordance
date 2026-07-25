@@ -1,0 +1,39 @@
+{
+  "assertion_id": "ecqm_02",
+  "program": "ecqm_validation",
+  "claim": "Submitted in QRDA: patient met the numerator \u2014 VTE prophylaxis administered the day of or day after hospital admission",
+  "verdict": "not_supported",
+  "model_verdict": "not_supported",
+  "rationale": "Admission was 06/03/2026, so the numerator window (day of or day after admission) would be 06/03 or 06/04. The record shows VTE prophylaxis (heparin) was not ordered until 06/05/2026 and first administered 06/05/2026 at 0915, two days after admission, with prophylaxis explicitly deferred at the time of admission.",
+  "evidence": [
+    {
+      "quote": "admitted 06/03/2026 1815",
+      "why": "Establishes admission date/time for calculating the day-of/day-after window.",
+      "verified": true
+    },
+    {
+      "quote": "prophylaxis deferred pending surgical evaluation for possible operative intervention",
+      "why": "Shows prophylaxis was not given at admission and was explicitly withheld.",
+      "verified": true
+    },
+    {
+      "quote": "Orders (06/05/2026 0800): heparin 5000 units subcutaneous every 8 hours, start now.",
+      "why": "Shows the prophylaxis order was not placed until 06/05, two days after admission.",
+      "verified": true
+    },
+    {
+      "quote": "heparin 5000 units given 06/05/2026 at 0915",
+      "why": "Shows actual administration occurred 06/05/2026, outside the day-of/day-after window (06/03-06/04).",
+      "verified": true
+    }
+  ],
+  "needs_human": true,
+  "human_reason": "The record does not support the submitted data. A human decides what happens next \u2014 correcting or deleting the submission, not the record.",
+  "policy_notes": [],
+  "model": "claude-sonnet-5",
+  "mode": "live",
+  "usage": {
+    "input_tokens": 1029,
+    "output_tokens": 408
+  }
+}

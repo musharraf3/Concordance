@@ -1,0 +1,34 @@
+{
+  "assertion_id": "ecqm_03",
+  "program": "ecqm_validation",
+  "claim": "Submitted in QRDA: patient excluded from the denominator \u2014 documented medical reason for no VTE prophylaxis",
+  "verdict": "not_supported",
+  "model_verdict": "not_supported",
+  "rationale": "The measure requires a documented medical reason for withholding VTE prophylaxis. The record only states that no prophylaxis was ordered, without any clinician-documented rationale (e.g., bleeding risk, thrombocytopenia) linking the low platelet count or any other finding to the decision to withhold prophylaxis. Absence of an explicit stated reason means this does not meet the exclusion criterion.",
+  "evidence": [
+    {
+      "quote": "No prophylaxis ordered at this time.",
+      "why": "States prophylaxis was withheld but gives no reason.",
+      "verified": true
+    },
+    {
+      "quote": "No prophylaxis ordered.",
+      "why": "Repeats absence of prophylaxis without any documented medical justification.",
+      "verified": true
+    },
+    {
+      "quote": "Platelets 96.",
+      "why": "A lab value alone, not explicitly tied by the clinician to the decision to withhold prophylaxis.",
+      "verified": true
+    }
+  ],
+  "needs_human": true,
+  "human_reason": "The record does not support the submitted data. A human decides what happens next \u2014 correcting or deleting the submission, not the record.",
+  "policy_notes": [],
+  "model": "claude-sonnet-5",
+  "mode": "live",
+  "usage": {
+    "input_tokens": 982,
+    "output_tokens": 440
+  }
+}
