@@ -85,7 +85,7 @@ What I'd defend: the architecture. Make the model quote the record, verify the q
 
 ## Responsible use
 
-Every record, claim, measure, and authorization in this repository is synthetic. Threshold and program descriptions are simplified summaries of public program documentation for demonstration only — not coding, compliance, or legal advice. Concordance generates no clinical documentation, changes no submission, and transmits nothing.
+Every record, claim, measure, and authorization in this repository is synthetic. Threshold and program descriptions are simplified summaries of public program documentation for demonstration only — not coding, compliance, or legal advice. Concordance generates no clinical documentation, and changes or submits nothing to a regulator. Live mode sends input records to Anthropic; only use synthetic data.
 
 ## Author
 

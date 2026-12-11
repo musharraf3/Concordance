@@ -99,11 +99,10 @@ def _post(payload: dict, retries: int = 3) -> dict:
             with urllib.request.urlopen(req, timeout=120) as resp:
                 return json.loads(resp.read().decode("utf-8"))
         except urllib.error.HTTPError as e:
-            body = e.read().decode("utf-8", "replace")[:300]
             if e.code in (429, 500, 502, 503, 529) and attempt < retries - 1:
                 time.sleep(3 * (attempt + 1))
                 continue
-            raise RuntimeError(f"API error {e.code}: {body}") from e
+            raise RuntimeError(f"Anthropic API error (HTTP {e.code})") from None
     raise RuntimeError("unreachable")
 
 

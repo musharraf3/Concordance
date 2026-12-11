@@ -34,6 +34,8 @@ import random
 from collections import defaultdict
 from pathlib import Path
 
+from .safe_paths import scoped_file
+
 # Conditions that carry risk-adjustment weight and recur across visits — the
 # population where "is this code supported by THIS encounter?" actually matters.
 CHRONIC_KEYWORDS = [
@@ -215,6 +217,6 @@ def write_cases(raw_dir: Path, out_dir: Path, n_per_class: int = 8) -> int:
         f.unlink()
     cases = build_cases(raw_dir, n_per_class)
     for c in cases:
-        (out_dir / f"{c['assertion_id']}.json").write_text(
+        (scoped_file(out_dir, f"{c['assertion_id']}.json")).write_text(
             json.dumps(c, indent=2), encoding="utf-8")
     return len(cases)

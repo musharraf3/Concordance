@@ -11,6 +11,8 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
+from .safe_paths import scoped_file
+
 from .models import Assertion, AuditProgram, EvidenceSpan, Reconciliation, Verdict
 from .score import Batch
 from .verify import apply
@@ -30,7 +32,7 @@ def all_cases(program: AuditProgram | None = None) -> list[Assertion]:
 
 
 def reconcile(a: Assertion, offline: bool = False, cache: bool = True) -> Reconciliation:
-    out = OUTPUTS / f"{a.assertion_id}.json"
+    out = scoped_file(OUTPUTS, f"{a.assertion_id}.json")
     if offline:
         if not out.exists():
             raise FileNotFoundError(
